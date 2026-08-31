@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"face-remember","appId":"1:636574384276:android:4f03fcadd1432546c8b481","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"face-remember","configurations":{"android":"1:636574384276:android:4f03fcadd1432546c8b481","ios":"1:636574384276:ios:807520236941f888c8b481"}}}}}}
